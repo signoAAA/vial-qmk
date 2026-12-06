@@ -16,6 +16,9 @@
     ]
   ],
   "encoders": [
-    ["KC_WH_U", "KC_WH_D"]
+    {
+      "ccw": "KC_WH_U",
+      "cw": "KC_WH_D"
+    }
   ]
 }
