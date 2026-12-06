@@ -14,5 +14,8 @@
       "KC_LEFT",
       "KC_RGHT"
     ]
+  ],
+  "encoders": [
+    ["KC_WH_U", "KC_WH_D"]
   ]
 }
