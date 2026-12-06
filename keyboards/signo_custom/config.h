@@ -1,8 +1,5 @@
 #pragma once
 
-#define VIAL_UNLOCK_COMBO_ROWS { 0, 3 }
-#define VIAL_UNLOCK_COMBO_COLS { 0, 3 }
-
 #define VIAL_TAP_DANCE_ENTRIES 16
 #define VIAL_COMBO_ENTRIES 8
 #define VIAL_KEY_OVERRIDE_ENTRIES 8
