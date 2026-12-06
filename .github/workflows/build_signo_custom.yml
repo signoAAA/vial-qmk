@@ -1,0 +1,29 @@
+name: Build Signo Custom Vial Firmware
+
+on:
+  push:
+    paths:
+      - "keyboards/signo_custom/**"
+      - ".github/workflows/build_signo_custom.yml"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository with submodules
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Set up QMK CLI
+        uses: qmk/qmk_cli_action@v1
+
+      - name: Compile signo_custom:vial
+        run: qmk compile -kb signo_custom -km vial
+
+      - name: Upload UF2 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: signo_custom_vial_uf2
+          path: "*.uf2"
