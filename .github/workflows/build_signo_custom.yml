@@ -20,6 +20,9 @@ jobs:
       - name: Mark workspace as safe for git
         run: git config --global --add safe.directory '*'
 
+      - name: Generate Vial Keyboard UID
+        run: python3 util/vial_generate_keyboard_uid.py
+
       - name: Compile signo_custom:vial
         run: make signo_custom:vial
 
