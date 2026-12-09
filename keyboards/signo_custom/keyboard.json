@@ -1,7 +1,7 @@
 {
-  "keyboard_name": "Signo Custom",
-  "manufacturer": "signo_custom",
-  "maintainer": "signo_custom",
+  "keyboard_name": "Sigmate Rev.1",
+  "manufacturer": "signoAAA",
+  "maintainer": "signoAAA",
   "development_board": "promicro_rp2040",
   "usb": {
     "vid": "0xFEED",
