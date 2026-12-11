@@ -10,7 +10,7 @@
   },
   "diode_direction": "COL2ROW",
   "matrix_pins": {
-    "cols": ["GP7", "GP8", "GP9", "GP21", "GP23", "GP20", "GP11"],
+    "cols": ["GP7", "GP8", "GP9", "GP21", "GP23", "GP20", "GP22"],
     "rows": ["GP2", "GP3", "GP4", "GP5", "GP6"]
   },
   "encoder": {
